@@ -1,0 +1,6 @@
+{
+  "name": "MacapáLuz",
+  "description": "Sistema Integrado de Gestão de Iluminação Pública, Operação de Ordens de Serviço, Inventário de Ativos (IPCadastro) e Simulação de Consumo Energético para Macapá.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
